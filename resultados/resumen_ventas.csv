@@ -1,0 +1,16 @@
+id,nombre,precio,id_producto,unidades,importe_total,pocas_ventas
+1,El resplandor - Stephen King,12.95,1,15,194.25,False
+2,It (Eso) - Stephen King,15.5,2,23,356.5,False
+3,Carrie - Stephen King,10.99,3,8,87.92,True
+4,La verdad sobre el caso Harry Quebert - Joel Dicker,14.9,4,30,447.0,False
+5,El libro de los Baltimore - Joel Dicker,13.5,5,12,162.0,False
+6,La desaparición de Stephanie Mailer - Joel Dicker,16.0,6,7,112.0,True
+7,Cementerio de animales - Stephen King,11.75,7,19,223.25,False
+8,Misery - Stephen King,10.5,8,11,115.5,False
+9,La torre oscura I - Stephen King,12.0,9,14,168.0,False
+10,1984 - George Orwell,9.95,10,25,248.74999999999997,False
+11,Cien años de soledad - Gabriel García Márquez,13.9,11,18,250.20000000000002,False
+12,El código Da Vinci - Dan Brown,11.99,12,22,263.78000000000003,False
+13,Los pilares de la Tierra - Ken Follett,18.5,13,9,166.5,True
+14,La sombra del viento - Carlos Ruiz Zafón,14.95,14,16,239.2,False
+15,El juego de Ender - Orson Scott Card,12.5,15,5,62.5,True
